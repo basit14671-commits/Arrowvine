@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1280" viewBox="0 0 720 1280">
+  <defs>
+    <linearGradient id="background" x2="1" y2="1">
+      <stop stop-color="#173a31"/>
+      <stop offset="1" stop-color="#10241f"/>
+    </linearGradient>
+    <linearGradient id="card" x2="0.9" y2="1">
+      <stop stop-color="#f8f6ed"/>
+      <stop offset="1" stop-color="#e7eee6"/>
+    </linearGradient>
+    <pattern id="dots" width="30" height="30" patternUnits="userSpaceOnUse">
+      <circle cx="15" cy="15" r="1.8" fill="#93a89d" opacity=".27"/>
+    </pattern>
+    <marker id="arrow" viewBox="0 0 24 24" markerWidth="24" markerHeight="24" refX="22" refY="12" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1 23 12 1 23Z" fill="#1e5c4d"/>
+    </marker>
+    <marker id="accent-arrow" viewBox="0 0 24 24" markerWidth="24" markerHeight="24" refX="22" refY="12" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1 23 12 1 23Z" fill="#e5745c"/>
+    </marker>
+  </defs>
+  <rect width="720" height="1280" rx="34" fill="url(#background)"/>
+  <circle cx="620" cy="170" r="180" fill="#4a7663" opacity=".13"/>
+  <circle cx="90" cy="1050" r="220" fill="#e5745c" opacity=".08"/>
+  <g transform="translate(112 115)" fill="none" stroke="#f4f3e9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M0 22V2h22V-18h26" stroke-width="8"/>
+    <path d="m43-28 22 10-22 10z" fill="#f4f3e9" stroke="none"/>
+  </g>
+  <text x="200" y="127" fill="#f4f3e9" font-family="Arial, sans-serif" font-size="40" font-weight="900" letter-spacing="2">ARROWVINE</text>
+  <text x="360" y="205" fill="#c6d6cb" font-family="Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="4" text-anchor="middle">TRACE THE PATH</text>
+  <rect x="50" y="270" width="620" height="650" rx="38" fill="#071c17" opacity=".28" transform="translate(0 12)"/>
+  <rect x="50" y="270" width="620" height="650" rx="38" fill="url(#card)"/>
+  <rect x="77" y="297" width="566" height="596" rx="25" fill="url(#dots)"/>
+  <g fill="none" stroke="#1e5c4d" stroke-width="16" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)">
+    <path d="M148 427h112v-76h127"/>
+    <path d="M485 355v111h92"/>
+    <path d="M574 535H460v85H329"/>
+    <path d="M149 661h115v-86h89"/>
+    <path d="M416 754v-83h122v-61"/>
+  </g>
+  <path d="M156 510h116v75h91" fill="none" stroke="#e5745c" stroke-width="17" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#accent-arrow)"/>
+  <circle cx="156" cy="510" r="12" fill="#e5745c"/>
+  <text x="360" y="1002" fill="#f4f3e9" font-family="Arial, sans-serif" font-size="30" font-weight="900" letter-spacing="3" text-anchor="middle">CLEAR THE BOARD</text>
+  <text x="360" y="1050" fill="#b9cbbf" font-family="Arial, sans-serif" font-size="19" font-weight="700" letter-spacing="2" text-anchor="middle">ONE ARROW AT A TIME</text>
+  <rect x="200" y="1110" width="320" height="62" rx="31" fill="#e5745c"/>
+  <text x="360" y="1150" fill="#fffaf4" font-family="Arial, sans-serif" font-size="20" font-weight="900" letter-spacing="2" text-anchor="middle">FIND THE OPEN PATH</text>
+</svg>

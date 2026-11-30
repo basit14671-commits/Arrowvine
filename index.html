@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#F5F0E8">
+  <title>Arrowvine</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://bridge.playgama.com/v2/stable/playgama-bridge.js"></script>
+  <script src="logic.js" defer></script>
+  <script src="game.js" defer></script>
+</head>
+<body>
+  <div id="stage" hidden>
+    <section id="menu-screen" class="screen menu-screen" aria-label="Main menu">
+      <div class="menu-content">
+        <div class="menu-logo" aria-label="Arrowvine">
+          <svg class="logo-arrow" viewBox="0 0 64 48" aria-hidden="true">
+            <path d="M8 36V23h18V11h16" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"></path>
+            <path d="m39 3 17 8-17 8z" fill="currentColor"></path>
+          </svg>
+          <span>ARROWVINE</span>
+        </div>
+        <div class="menu-actions">
+          <button id="play-button" class="primary-button" type="button">Play</button>
+          <button id="exit-button" class="primary-button" type="button">Exit</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="difficulty-screen" class="screen picker-screen" aria-label="Choose difficulty" hidden>
+      <div class="picker-content">
+        <button id="difficulty-back" class="back-link" type="button">← Back</button>
+        <h1>Choose difficulty</h1>
+        <div class="difficulty-list">
+          <button class="difficulty-button" data-difficulty="easy" type="button">Easy</button>
+          <button class="difficulty-button" data-difficulty="medium" type="button">Medium</button>
+          <button class="difficulty-button" data-difficulty="hard" type="button">Hard</button>
+          <button class="difficulty-button" data-difficulty="extraHard" type="button">Extra Hard</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="game-screen" class="screen game-screen" aria-label="Arrowvine game" hidden>
+      <div class="game-shell">
+        <header class="topbar" aria-label="Game status">
+          <div class="top-row">
+            <button id="game-menu-button" class="icon-button home-button" type="button" aria-label="Back to menu" title="Back to menu">⌂</button>
+            <div class="level-pill"><span id="difficulty-value">EASY</span><strong>Level <span id="level-value">1</span></strong></div>
+            <div class="arrows-pill"><strong id="arrows-value">0</strong><span>ARROWS LEFT</span></div>
+          </div>
+          <div class="status-row">
+            <div class="hearts-status"><span class="stat-label">HEARTS</span><div id="hearts" class="hearts" aria-label="3 hearts"></div></div>
+            <button id="sound-button" class="icon-button sound-button" type="button" aria-label="Turn sound off" title="Sound on">♫</button>
+          </div>
+        </header>
+
+        <section class="board-stage" aria-label="Puzzle board">
+          <canvas id="board" aria-label="Arrow puzzle. Tap an arrow to remove it." role="img"></canvas>
+          <div id="tutorial" class="tutorial" aria-live="polite" hidden></div>
+          <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+          <section id="complete-overlay" class="result-overlay" aria-labelledby="complete-title" hidden>
+            <div class="result-panel">
+              <div class="result-mark win-mark" aria-hidden="true">✦</div>
+              <p class="result-kicker">LEVEL COMPLETE</p>
+              <h2 id="complete-title">A clear path.</h2>
+              <p class="result-copy">The path is clear. Ready for the next one?</p>
+              <button id="next-button" class="primary-button" type="button">Next level <span aria-hidden="true">→</span></button>
+            </div>
+          </section>
+
+          <section id="failed-overlay" class="result-overlay" aria-labelledby="failed-title" hidden>
+            <div class="result-panel">
+              <div class="result-mark fail-mark" aria-hidden="true">↻</div>
+              <p class="result-kicker">PATH BLOCKED</p>
+              <h2 id="failed-title">Try another route.</h2>
+              <p class="result-copy">Take a breath and start this level again.</p>
+              <button id="retry-button" class="primary-button" type="button">Try again <span aria-hidden="true">↻</span></button>
+            </div>
+          </section>
+        </section>
+
+        <footer class="controls" aria-label="Game tools">
+          <div class="powerup-controls" role="group" aria-label="Power-ups">
+            <button id="hint-button" class="powerup-button" type="button" aria-label="Watch an ad for a hint">
+              <span class="powerup-icon" aria-hidden="true">✦</span><span>Hint</span><span id="hint-ad-tag" class="powerup-ad-tag">AD</span>
+            </button>
+            <button id="vanisher-button" class="powerup-button" type="button" aria-label="Watch an ad for the arrow vanisher" aria-pressed="false">
+              <span class="powerup-icon" aria-hidden="true">↗</span><span>Arrow vanisher</span><span id="vanisher-ad-tag" class="powerup-ad-tag">AD</span>
+            </button>
+          </div>
+          <p class="footer-note">Find the open path.</p>
+        </footer>
+      </div>
+    </section>
+
+    <section id="thanks-screen" class="screen thanks-screen" aria-label="Thanks for playing" hidden>
+      <div class="thanks-content">
+        <h1>Thanks for playing</h1>
+        <button id="menu-button" class="primary-button" type="button">Back to Menu</button>
+      </div>
+    </section>
+  </div>
+</body>
+</html>
